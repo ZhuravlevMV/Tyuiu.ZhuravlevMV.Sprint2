@@ -9,7 +9,7 @@ namespace Tyuiu.ZhuravlevMV.Sprint2.Task0.V12.Lib
             res.SetValue(x - 620 == y, 0);
             res.SetValue(x - 620 != y, 1);
             res.SetValue(y < x, 2);
-            res.SetValue(x > y, 3);
+            res.SetValue(y > x, 3);
             res.SetValue(y <= x, 4);
             res.SetValue(y >= x, 5);
             return res;
