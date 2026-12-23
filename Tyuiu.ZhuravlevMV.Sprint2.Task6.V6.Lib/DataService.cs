@@ -27,7 +27,8 @@ namespace Tyuiu.ZhuravlevMV.Sprint2.Task6.V6.Lib
                 14 => "Туз",
                 _ => throw new ArgumentException()
             };
-            return $"{rank} {suit}";
+            return $"{rank.ToLower()} {suit}";
         }
     }
 }
+
